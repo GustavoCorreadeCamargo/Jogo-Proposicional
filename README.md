@@ -4,5 +4,5 @@ Desenvolvedores:
 Gustavo Corrêa de Camargo,
 Emanuel de Jesus Faustino Afonso,
 Igor Klemann Wendling,
-Alysson  da silva pereira,
+Alysson  da Silva Pereira,
 Vinicius Gabriel Rodrigues Medrades.
